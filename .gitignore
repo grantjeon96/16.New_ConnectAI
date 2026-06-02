@@ -1,0 +1,13 @@
+# Connect AI local backup scripts ignore
+connect_ai_secrets_backup.zip
+*.zip
+__pycache__/
+*.pyc
+
+# Environment variables (secrets, API keys)
+.env
+.env.*
+
+# Automated content generation output folder (Allow tracking)
+!output/
+scratch/
